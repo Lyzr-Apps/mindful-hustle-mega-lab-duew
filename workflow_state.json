@@ -1,0 +1,61 @@
+{
+  "agents": [
+    {
+      "agent_id": "6999de82067ed23a02cf7e9c",
+      "name": "Mindset Coach Agent",
+      "node_id": "mindset_coach",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "temperature": 0.7,
+      "top_p": 0.95,
+      "has_tools": false,
+      "has_knowledge_base": false,
+      "has_image_output": false,
+      "has_voice": false,
+      "has_file_output": false,
+      "response_schema_file": "response_schemas/mindset_coach_agent_response.json"
+    },
+    {
+      "agent_id": "6999de821868c611d869807c",
+      "name": "Mood Pattern Analyst Agent",
+      "node_id": "mood_analyst",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "temperature": 0.4,
+      "top_p": 1,
+      "has_tools": false,
+      "has_knowledge_base": false,
+      "has_image_output": false,
+      "has_voice": false,
+      "has_file_output": false,
+      "response_schema_file": "response_schemas/mood_pattern_analyst_agent_response.json"
+    },
+    {
+      "agent_id": "6999de82d8b0b100ee81f5e3",
+      "name": "Motivational Reminder Agent",
+      "node_id": "motivational_reminder",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "temperature": 0.8,
+      "top_p": 0.95,
+      "has_tools": false,
+      "has_knowledge_base": false,
+      "has_image_output": false,
+      "has_voice": false,
+      "has_file_output": false,
+      "response_schema_file": "response_schemas/motivational_reminder_agent_response.json"
+    }
+  ],
+  "schedules": [
+    {
+      "schedule_id": "6999de97399dfadeac37f8cc",
+      "agent_id": "6999de82d8b0b100ee81f5e3",
+      "agent_name": "Motivational Reminder Agent",
+      "cron_expression": "0 8 * * *",
+      "timezone": "America/New_York",
+      "message": "Generate a morning motivational message for a sole proprietor. Time of day: morning. Recent mood context: The user is starting their day and needs an energizing, forward-looking affirmation to set a positive tone.",
+      "is_active": true,
+      "next_run_time": "2026-02-22T08:00:00-05:00"
+    }
+  ]
+}

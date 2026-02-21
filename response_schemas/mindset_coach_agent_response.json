@@ -1,0 +1,30 @@
+{
+  "agent_name": "Mindset Coach Agent",
+  "agent_id": "6999de82067ed23a02cf7e9c",
+  "description": "Core conversational coach that delivers personalized affirmations, addresses struggles like work-life guilt, income anxiety, imposter syndrome, isolation, burnout, and time management overwhelm. Provides actionable positivity strategies, wellness resource suggestions, and empathetic encouragement tailored to sole proprietors balancing business and family.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "affirmation": "string",
+    "validation": "string",
+    "reframe": "string",
+    "strategy": "string",
+    "resource_suggestion": "string"
+  },
+  "example_response": {
+    "affirmation": "A personalized affirmation",
+    "validation": "Empathetic validation of the user's feelings",
+    "reframe": "A reframing strategy",
+    "strategy": "An actionable positivity strategy or wellness tip",
+    "resource_suggestion": "Optional wellness resource suggestion"
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/image.png"
+      }
+    ]
+  }
+}

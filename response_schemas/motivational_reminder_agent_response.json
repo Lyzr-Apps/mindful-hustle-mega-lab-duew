@@ -1,0 +1,22 @@
+{
+  "agent_name": "Motivational Reminder Agent",
+  "agent_id": "6999de82d8b0b100ee81f5e3",
+  "description": "Generates context-aware motivational messages, affirmations, and gentle check-in prompts. Adapts tone based on recent mood data. Also triggers smart interventions when negative mood trends are detected.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "message": "string",
+    "affirmation": "string",
+    "type": "string",
+    "is_intervention": "boolean",
+    "intervention_prompt": "string"
+  },
+  "example_response": {
+    "message": "The motivational message",
+    "affirmation": "A short affirmation",
+    "type": "One of: morning_boost, midday_grounding, evening_reflection, smart_intervention",
+    "is_intervention": false,
+    "intervention_prompt": "Only if is_intervention is true, a gentle prompt to chat with coach"
+  }
+}

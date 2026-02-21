@@ -1,0 +1,45 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "User Input",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "mindset_coach",
+      "type": "Agent",
+      "label": "Mindset Coach Agent",
+      "nodeCategory": "agent",
+      "agent_id": "6999de82067ed23a02cf7e9c"
+    },
+    {
+      "id": "mood_analyst",
+      "type": "Agent",
+      "label": "Mood Pattern Analyst Agent",
+      "nodeCategory": "agent",
+      "agent_id": "6999de821868c611d869807c"
+    },
+    {
+      "id": "motivational_reminder",
+      "type": "Agent",
+      "label": "Motivational Reminder Agent",
+      "nodeCategory": "agent",
+      "agent_id": "6999de82d8b0b100ee81f5e3"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "mindset_coach"
+    },
+    {
+      "source": "input_node",
+      "target": "mood_analyst"
+    },
+    {
+      "source": "input_node",
+      "target": "motivational_reminder"
+    }
+  ]
+}

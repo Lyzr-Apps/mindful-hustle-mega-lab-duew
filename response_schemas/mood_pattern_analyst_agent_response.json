@@ -1,0 +1,56 @@
+{
+  "agent_name": "Mood Pattern Analyst Agent",
+  "agent_id": "6999de821868c611d869807c",
+  "description": "Analyzes the user's mood log history to detect emotional patterns, recurring triggers, and trends over time. Generates insight summaries and recommends targeted coping strategies or coach conversation topics.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "overall_trend": "string",
+    "trend_summary": "string",
+    "patterns": [
+      {
+        "pattern": "string",
+        "description": "string"
+      }
+    ],
+    "triggers": [
+      {
+        "trigger": "string",
+        "frequency": "string",
+        "impact": "string"
+      }
+    ],
+    "recommendations": [
+      {
+        "title": "string",
+        "description": "string",
+        "category": "string"
+      }
+    ]
+  },
+  "example_response": {
+    "overall_trend": "One of: improving, declining, stable, insufficient_data",
+    "trend_summary": "Brief summary of the overall emotional trend",
+    "patterns": [
+      {
+        "pattern": "Pattern name",
+        "description": "Pattern description"
+      }
+    ],
+    "triggers": [
+      {
+        "trigger": "Trigger name",
+        "frequency": "How often this trigger occurs",
+        "impact": "Impact on mood"
+      }
+    ],
+    "recommendations": [
+      {
+        "title": "Recommendation title",
+        "description": "Recommendation description",
+        "category": "Category of the recommendation"
+      }
+    ]
+  }
+}
